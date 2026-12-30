@@ -2,14 +2,14 @@
 
 **Taimuresu** is a *Friday Night Funkin'* character/rechart drawn in **MS Paint** in the classic *But Bad* / *Dave and Bambi* style!
 
-![Taimuresu Spritesheet](assets/images/characters/Thearchy_Man.png)
+![Taimuresu Spritesheet](images/characters/Thearchy_Man.png)
 
 ## ✨ Features / Recursos
 - **5 Custom Animations:** `idle`, `singLEFT`, `singDOWN`, `singUP`, and `singRIGHT`.
 - **Custom Health Icon:** Thumbs-up (**Like**) when winning and thumbs-down (**Dislike**) when losing!
 - **Engine Support:** Ready to use on **JS Engine** and **Psych Engine**.
 
-![Taimuresu Health Icon](assets/images/icons/icon-ThearExpunged.png)
+![Taimuresu Health Icon](images/icons/icon-ThearExpunged.png)
 
 ---
 
